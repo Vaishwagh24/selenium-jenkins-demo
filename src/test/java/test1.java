@@ -27,13 +27,6 @@ public class test1 {
         Assert.assertTrue(title.contains("Google"));
     }
 
-    @Test
-    public void test(){
-        driver.get("https://www.google.com/");
-        String title=driver.getTitle();
-        System.out.println("The title is: " + title);
-        Assert.assertTrue(title.contains("Google"));
-    }
 
     @AfterTest
     public void close()
